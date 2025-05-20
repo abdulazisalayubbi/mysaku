@@ -5,7 +5,7 @@ import 'package:flutter_timezone/flutter_timezone.dart';
 
 class NotifService {
   final notificationPlugin = FlutterLocalNotificationsPlugin();
-  bool _isInitialized = false;
+  final bool _isInitialized = false;
   bool get isInitialized => _isInitialized;
   Future<void> initNotification() async {
     if (_isInitialized) return;
@@ -72,7 +72,7 @@ class NotifService {
       title,
       body,
       scheduleDate,
-      const NotificationDetails(),
+       notificationDetails(),
       androidScheduleMode: AndroidScheduleMode.exact,
       matchDateTimeComponents: DateTimeComponents.time,
     );

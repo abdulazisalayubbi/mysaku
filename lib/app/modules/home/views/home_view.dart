@@ -19,7 +19,7 @@ class HomeView extends GetView<HomeController> {
               title: "Saat nya makan woi",
               body: "Halo saat nya makan",
               hour: 17,
-              minutes: 15,
+              minutes: 44,
             );
           },
         ),
