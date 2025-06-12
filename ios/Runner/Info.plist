@@ -50,5 +50,10 @@
   <string>fetch</string>
   <string>remote-notification</string>
 </array>
+<key>NSCameraUsageDescription</key>
+<string>Kami memerlukan akses kamera untuk mengambil gambar Aktifitas anak.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Kami memerlukan akses galeri untuk memilih gambar Aktifitas anak.</string>
+
 </dict>
 </plist>
